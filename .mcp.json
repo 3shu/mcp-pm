@@ -1,9 +1,0 @@
-{
-  "mcpServers": {
-    "mcp-pm": {
-      "command": "node",
-      "args": ["dist/mcp-server/index.js"],
-      "cwd": "/Users/3shumac/Documents/sdc/work/mcp-pm"
-    }
-  }
-}
